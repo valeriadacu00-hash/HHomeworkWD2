@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Newest Assistant | The Artisan Oven</title>
+    <link rel="stylesheet" href="styles.css"> 
+    <link rel="stylesheet" href="chatbot.css"> 
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <nav aria-label="Main Navigation">
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="overview.html">Services Overview</a></li>
+            <li><a href="card.html">Contact Card</a></li>
+            <li><a href="chatbot.html">Ask Our Newest Assistant</a></li>
+        </ul>
+    </nav>
+
+    <main id="main-content">
+        <section class="chat-container">
+            <h2>Chat with Our Newest Assistant</h2>
+            <div id="chat-window" class="chat-window">
+                <div class="message bot-message">Hello! Ask me about our menu, hours, or location.</div>
+            </div>
+
+            <div class="quick-replies">
+                <button type="button" class="bubble-btn">What time do you close?</button>
+                <button type="button" class="bubble-btn">Where are you located?</button>
+                <button type="button" class="bubble-btn">Vegan options?</button>
+            </div>
+            
+            <form id="chat-form" class="chat-form">
+                <input type="text" id="user-input" placeholder="Or type a message..." required autocomplete="off">
+                <button type="submit">Send</button>
+            </form>
+            
+        </section>
+    </main>
+
+    <script src="chatbot.js"></script>
+    
+</body>
+</html>

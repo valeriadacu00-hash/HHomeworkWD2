@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | The Cutesy Oven</title>
+    <link rel="stylesheet" href="figma-auth.css">
+</head>
+<body>
+
+    <div class="auth-container">
+        
+        <div class="auth-wrapper">
+            
+            <div class="panel form-panel">
+                <div class="login-card">
+                    <h3 class="bakery-name">The Cutesy Oven</h3>
+                    <h1 class="login-title">Login</h1>
+                    
+                    <form class="auth-form">
+                        <div class="input-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" placeholder="username@gmail.com">
+                        </div>
+                        
+                        <div class="input-group">
+                            <label for="password">Password</label>
+                            <div class="password-wrapper">
+                                <input type="password" id="password" placeholder="Password">
+                            </div>
+                        </div>
+                        
+                        <a href="#" class="forgot-link">Forgot Password?</a>
+                        
+                        <button type="submit" class="btn-signin">Sign in</button>
+                    </form>
+                    
+                    <div class="register-prompt">
+                        <span class="text-dark">Don't have an account yet?</span>
+                        <a href="#" class="text-green">Register for free</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="panel visual-panel">
+                <img src="cat-mascot.png" alt="Artisan Oven Mascot" class="mascot-img">
+            </div>
+
+        </div> </div> </body>
+</html>
+
+<script>
+    const loginForm = document.querySelector('.auth-form');
+    
+    loginForm.addEventListener('submit', function(event) {
+        event.preventDefault(); 
+        
+        const emailInput = document.getElementById('email').value;
+        if (!emailInput.includes('@gmail.com')) {
+            alert("Error: Please use a valid @gmail.com address to log in.");
+            return; 
+        }
+        
+        window.location.href = 'home.html';;
+    });
+</script>
